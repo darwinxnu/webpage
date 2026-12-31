@@ -42,9 +42,9 @@
           <a class="pill pill--ghost" href="#projects">View work</a>
         </div>
         <p class="hero__blurb">
-          Platform engineer across Linux, Kubernetes and cloud. I build the
-          infrastructure, pipelines and tooling that let teams ship and scale
-          without thinking about it.
+          Linux, cloud and platform engineer. I build the infrastructure,
+          pipelines and tooling that let teams ship and scale without
+          thinking about it.
         </p>
         <span class="hero__tag"><i class="blink-dot" aria-hidden="true"></i> Open to work · v.2026</span>
       </div>
@@ -85,7 +85,7 @@
     <section id="about" class="about section--dark">
       <div class="section-head">
         <h2 class="label">(01) About</h2>
-        <p class="label label--right">Linux · Cloud · DevOps</p>
+        <p class="label label--right">Linux · Cloud · IT · Platform</p>
       </div>
 
       <div class="about__grid">
@@ -104,8 +104,18 @@
             microVM sessions running 50+ at a time.
           </p>
           <p data-reveal>
-            Now focused on Kubernetes, CI/CD, infrastructure as code and
-            AWS/GCP, working toward a Cloud and DevOps engineering role.
+            MCA student at Rajagiri College of Social Sciences, Kalamassery.
+            BCA in Cybersecurity, Ethical Hacking and Digital Forensics from
+            Yenepoya University, Bangalore (CGPA 9.12). Previously Platform
+            Engineering Intern, then Platform Engineer (Contract), at ZecurX
+            Cybersecurity.
+          </p>
+          <p data-reveal>
+            Now focused on Linux, cloud, Kubernetes, CI/CD and infrastructure
+            as code on AWS/GCP, working toward Linux, cloud, IT and platform
+            engineering roles. 1st place, IBM National Technical Paper
+            Presentation (2025). Certificate of Appreciation for responsible
+            disclosure of a P1 vulnerability in a university system (2026).
           </p>
         </div>
 
@@ -118,9 +128,9 @@
             <p><span class="prompt">$</span> whoami</p>
             <p class="out">infrastructure-engineer &amp;&amp; systems-builder</p>
             <p><span class="prompt">$</span> cat interests.txt</p>
-            <p class="out">Linux, Kubernetes, Cloud, CI/CD, IaC</p>
+            <p class="out">Linux, Cloud, IT, Kubernetes, CI/CD</p>
             <p><span class="prompt">$</span> ls -la skills/</p>
-            <p class="out">linux/ docker/ k8s/ go/ ci-cd/</p>
+            <p class="out">linux/ bash/ docker/ k8s/ cloud/</p>
             <p><span class="prompt">$</span> <span class="caret" aria-hidden="true"></span></p>
           </div>
         </aside>
@@ -149,11 +159,11 @@
             <div class="ticker" data-ticker style="--speed: 26s">
               <div class="ticker__track">
                 <div class="ticker__group">
-                  <span>Go</span><i>·</i><span>Rust</span><i>·</i><span>Bash</span><i>·</i><span>Python</span><i>·</i><span>C</span><i>·</i><span>SQL</span><i>·</i>
+                  <span>Bash</span><i>·</i><span>Go</span><i>·</i><span>C</span><i>·</i><span>Java</span><i>·</i><span>SQL</span><i>·</i><span>PL/SQL</span><i>·</i><span>Python</span><i>·</i><span>Rust (learning)</span><i>·</i>
                 </div>
               </div>
             </div>
-            <p class="skill-block__desc">Go for platforms and CLIs, Bash and Python for glue, Rust and C for the low level.</p>
+            <p class="skill-block__desc">Bash is my daily driver. Go for platforms and CLIs. Working knowledge of C, Java, SQL, PL/SQL and a little Python. Rust basics, still learning it; I use it in systems projects for its memory safety.</p>
           </div>
         </article>
 
@@ -288,17 +298,26 @@
           <ul class="project__tags" aria-label="Tech used"><li>Go</li><li>Rust</li><li>Kubernetes</li><li>GitLab CI</li></ul>
         </a>
 
-        <a class="project" href="https://github.com/abhi-vmlinuz/rinode" target="_blank" rel="noopener">
+        <a class="project" href="https://github.com/abhi-vmlinuz/runix" target="_blank" rel="noopener">
           <span class="project__num">02.</span>
           <div class="project__main">
-            <h3 class="project__title">rinode <span class="project__arrow" aria-hidden="true">↗</span></h3>
-            <p class="project__desc">Linux filesystem recovery utility that keeps deleted files restorable by retaining inodes instead of copying data. Uses statx, renameat2 and FICLONE across ext4, Btrfs and XFS, with a CLI/TUI and SQLite audit trail.</p>
+            <h3 class="project__title">runix <span class="project__arrow" aria-hidden="true">↗</span></h3>
+            <p class="project__desc">Minimal Linux init system and service supervisor I'm building to learn Linux deeply. Boots graphical Void and Arch sessions, supervises services with cgroups v2, socket activation, and runs upstream systemd units for Docker, containerd and Bluetooth. In beta, maintained in the open.</p>
           </div>
-          <ul class="project__tags" aria-label="Tech used"><li>Rust</li><li>Linux</li><li>SQLite</li></ul>
+          <ul class="project__tags" aria-label="Tech used"><li>Rust (learning)</li><li>Linux</li><li>cgroups v2</li></ul>
         </a>
 
-        <a class="project" href="https://github.com/abhi-vmlinuz/tquery" target="_blank" rel="noopener">
+        <a class="project" href="https://github.com/abhi-vmlinuz/ship" target="_blank" rel="noopener">
           <span class="project__num">03.</span>
+          <div class="project__main">
+            <h3 class="project__title">ship <span class="project__arrow" aria-hidden="true">↗</span></h3>
+            <p class="project__desc">Signed release engine for GitHub and GitLab releases. Builds, signs and publishes release artifacts; I use it to cut runix releases.</p>
+          </div>
+          <ul class="project__tags" aria-label="Tech used"><li>Go</li><li>CI/CD</li><li>Releases</li></ul>
+        </a>
+
+<a class="project" href="https://github.com/abhi-vmlinuz/tquery" target="_blank" rel="noopener">
+          <span class="project__num">04.</span>
           <div class="project__main">
             <h3 class="project__title">tquery <span class="project__arrow" aria-hidden="true">↗</span></h3>
             <p class="project__desc">Interactive JSON query and visualization CLI for API, Docker and Kubernetes output. Embedded jq via gojq, live filtering, Vim-style navigation and shell completions.</p>
@@ -306,8 +325,27 @@
           <ul class="project__tags" aria-label="Tech used"><li>Go</li><li>jq</li><li>TUI</li></ul>
         </a>
 
+<a class="project" href="https://github.com/abhi-vmlinuz/ports" target="_blank" rel="noopener">
+          <span class="project__num">05.</span>
+          <div class="project__main">
+            <h3 class="project__title">ports <span class="project__arrow" aria-hidden="true">↗</span></h3>
+            <p class="project__desc">Linux port and process inspector that parses /proc directly to show what is listening, which process owns it, and why.</p>
+          </div>
+          <ul class="project__tags" aria-label="Tech used"><li>Go</li><li>Linux</li><li>/proc</li></ul>
+        </a>
+
+        <a class="project" href="https://github.com/abhi-vmlinuz/rinode" target="_blank" rel="noopener">
+          <span class="project__num">06.</span>
+          <div class="project__main">
+            <h3 class="project__title">rinode <span class="project__arrow" aria-hidden="true">↗</span></h3>
+            <p class="project__desc">Linux filesystem recovery utility that keeps deleted files restorable by retaining inodes instead of copying data. Uses statx, renameat2 and FICLONE across ext4, Btrfs and XFS, with a CLI/TUI and SQLite audit trail.</p>
+          </div>
+          <ul class="project__tags" aria-label="Tech used"><li>Rust</li><li>Linux</li><li>SQLite</li></ul>
+        </a>
+
+
         <a class="project" href="https://github.com/abhi-vmlinuz/Aider" target="_blank" rel="noopener">
-          <span class="project__num">04.</span>
+          <span class="project__num">07.</span>
           <div class="project__main">
             <h3 class="project__title">Aider <span class="project__arrow" aria-hidden="true">↗</span></h3>
             <p class="project__desc">Cross-platform system audit tool that flags misconfigurations and weak permissions on Linux and macOS. Won 1st place at the IBM National Technical Paper Presentation.</p>
@@ -340,7 +378,7 @@
           <span class="contact__link-label">GitHub</span>
           <span class="contact__link-value">@abhi-vmlinuz</span>
         </a>
-        <a href="https://linkedin.com/in/abiieyyyy" target="_blank" rel="noopener">
+        <a href="https://linkedin.com/in/abhishekvincent" target="_blank" rel="noopener">
           <span class="contact__link-label">LinkedIn</span>
           <span class="contact__link-value">Abhishek Vincent</span>
         </a>
